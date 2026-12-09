@@ -1,14 +1,15 @@
 class Solution:
-    def findDuplicate(self, nums: list[int]) -> int:
+    def findDuplicate(self, arr: list[int]) -> int:
         l,r=0,0
         while True:
-            l=nums[l]
-            r=nums[nums[r]]
+            l=arr[l]
+            r=arr[arr[r]]
             if l==r:
                 break
         l=0
         while True:
-            l=nums[l]
-            r=nums[r]
+            l=arr[l]
+            r=arr[r]
             if l==r:
-                return r
+                return l
+        
