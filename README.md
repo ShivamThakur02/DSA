@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/ShivamThakur02/DSA/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/ShivamThakur02/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/ShivamThakur02/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0704-binary-search](https://github.com/ShivamThakur02/DSA/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/ShivamThakur02/DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/ShivamThakur02/DSA/tree/master/0853-car-fleet) |
 ## Dynamic Programming
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ShivamThakur02/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShivamThakur02/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/ShivamThakur02/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/ShivamThakur02/DSA/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
