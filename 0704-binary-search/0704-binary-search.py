@@ -1,13 +1,12 @@
 class Solution:
-    def search(self, arr: list[int], target: int) -> int:
-        s,e=0,len(arr)-1
-        while s<=e:
-            mid=(s+e)//2
-            if arr[mid]==target:
+    def search(self, nums: list[int], target: int) -> int:
+        l,r=0,len(nums)-1
+        while l<=r:
+            mid=(l+r)//2
+            if nums[mid]==target:
                 return mid
-            elif arr[mid]>target:
-                e=mid-1
+            elif nums[mid]<target:
+                l=mid+1
             else:
-                s=mid+1
+                r=mid-1
         return -1
-        
