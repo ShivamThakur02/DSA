@@ -1,6 +1,5 @@
 class Solution:
     def searchMatrix(self, matrix: list[list[int]], target: int) -> bool:
-        row,column=len(matrix),len(matrix[0])
         low,high=0,len(matrix)-1
         while low<=high:
             row=(low+high)//2
@@ -10,21 +9,14 @@ class Solution:
                 low=row+1
             else:
                 break
-        if not (low<=high):
-            return False
-        row=(low+high)//2
         l,r=0,len(matrix[0])-1
         while l<=r:
             mid=(l+r)//2
-            if matrix[row][mid]>target:
-                r=mid-1
+            if matrix[row][mid]==target:
+                return True
             elif matrix[row][mid]<target:
                 l=mid+1
             else:
-                return True
+                r=mid-1
         return False
-            
-
-
-
         
