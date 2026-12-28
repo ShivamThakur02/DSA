@@ -9,6 +9,8 @@ class Solution:
                 low=row+1
             else:
                 break
+        if high<low:
+            return False
         l,r=0,len(matrix[0])-1
         while l<=r:
             mid=(l+r)//2
